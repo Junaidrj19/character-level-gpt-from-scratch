@@ -1,0 +1,48 @@
+Prompt: ROMEO:
+Sampling seed: 2026
+Max new tokens: 500
+
+=== Pretrained + fine-tuned GPT ===
+ROMEO:
+No restor regive. Swain, say, which they to lefit him?
+
+GLOUCESTER:
+And that Richard I
+I fees alour war.
+Take he at whom the hear
+name; should me afforgetful near you from me,
+Commine,
+Back would it in the next me, shall
+Amongstitle, go have in Marcius,
+Wiser I beggainn Richardel's many loar old:
+But we come of heaving desire.
+This is, my totalen as which would on this neck!
+
+ANGELO:
+But there and now he protest.
+Made, remogioned to the subjure,
+''Tis with, fair
+call a last perpeius. Two fray' 
+
+=== Scratch GPT ===
+ROMEO:
+Sefrer, isre: by.
+
+Lowry saop茶lds.
+
+Thate willficed tho nobingherer ame thader. ickied
+Iff thatll grid thast whe at anrm oteh: gron saresh,
+greved cod myof's nead yof froy meave wistr,
+Bat! wouth itldey aven heames share
+y fit fis da gsise aninuink culkinss
+An my teaunnce ache kigang, you ar olich wod woze
+emerth mave.
+
+Whou my wis ilol, dioth Bengut, berd. noor yough the.
+
+Asthill beve, destavak;
+Couche rrothstherst ovo rowined'st' theZou.
+
+IXK:
+Nomos, ea, haiomy hy aflac, perrrioay sengerd
+t 

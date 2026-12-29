@@ -1,0 +1,32 @@
+{
+  "evaluation": {
+    "seed": 1234,
+    "eval_batches": 200,
+    "batch_size": 64,
+    "block_size": 64,
+    "targets_evaluated": 819200,
+    "validation_file": "data/shakespeare/val.txt",
+    "device": "mps"
+  },
+  "model_config": {
+    "vocab_size": 5006,
+    "n_embd": 64,
+    "n_head": 4,
+    "n_layer": 4,
+    "block_size": 64,
+    "dropout": 0.0
+  },
+  "finetuned": {
+    "checkpoint": "checkpoints/best_finetuned_gpt.pt",
+    "checkpoint_iteration": 4000,
+    "checkpoint_best_val_loss": 1.6590602397918701,
+    "fixed_batch_val_loss": 1.656001073718071
+  },
+  "scratch": {
+    "checkpoint": "checkpoints/best_scratch_gpt.pt",
+    "checkpoint_iteration": 4500,
+    "checkpoint_best_val_loss": 2.201751947402954,
+    "fixed_batch_val_loss": 2.193498706817627
+  },
+  "relative_loss_reduction_percent": 24.504123546047975
+}

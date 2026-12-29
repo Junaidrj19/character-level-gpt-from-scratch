@@ -1,0 +1,32 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches and build files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# macOS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Large WikiText-103 data (regenerate with download_dataset.py; not redistributed)
+data/pretraining/*.txt
+
+# Tiny Shakespeare is public-domain text and is intentionally tracked in data/shakespeare/.
+# Documentation, source code, charts, results JSON, and config/tokenizer.json are also tracked.
+
+# Model checkpoints (train locally or distribute separately)
+checkpoints/*.pt
+
+# Generated training logs
+logs/
